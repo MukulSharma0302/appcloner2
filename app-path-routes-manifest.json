@@ -1,0 +1,17 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/careers/page": "/careers",
+  "/complaint-desk/page": "/complaint-desk",
+  "/confidentiality/page": "/confidentiality",
+  "/disclaimer/page": "/disclaimer",
+  "/favicon.ico/route": "/favicon.ico",
+  "/newsroom/page": "/newsroom",
+  "/page": "/",
+  "/privacy-policy/page": "/privacy-policy",
+  "/refund-policy/page": "/refund-policy",
+  "/report-abuse/page": "/report-abuse",
+  "/services/[service]/page": "/services/[service]",
+  "/terms/page": "/terms"
+}
